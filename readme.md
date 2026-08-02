@@ -14,7 +14,9 @@ Here is a list of the current projects for quick reference
 
 Simply clone the git repo:
 
-`git clone 
+`git clone https://github.com/Gammer0909/ml-go.git`
+
+Make sure to add a `main.go` file, then enjoy messing around!
 
 ## N-Gram
 
